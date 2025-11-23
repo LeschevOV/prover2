@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navig">
+            <a href="#block" class="nav-link">О проекте</a>
+            <a href="#block1" class="nav-link">Направления</a>
+            <a href="#block2" class="nav-link">Галерея</a>
+            <a href="#block3" class="nav-link">Планирование</a>
+            <a href="#block4" class="nav-link">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="block" id="block">
+            <div class="blok">
+                <h2 class="caption">О проекте</h2>
+                <p class="text1">Добро пожаловать на сайт "Путешествия по России"! Здесь вы найдете информацию о самых интересных местах нашей страны.</p>
+                <p class="text1">Россия-самая большая страна в мире, и на ее территории расположено множество уникальных природных и культурных достопримечательностей. </p>
+            </div>
+        </section>
+
+        <section class="block1" id="block1">
+            <div class="blok1">
+                <h2 class="caption">Популярные направления</h2>
+                <h3 class="caption">Топ-5 направлений для путешествий по России:</h3>
+                <p class="text1">1. Озеро Байкал.</p>
+                <p class="text1">2. Камчатка. </p>
+                <p class="text1">3. Золотое кольцо России. </p>
+                <p class="text1">4. Алтай. </p>
+                <p class="text1">5. Калининградская область. </p>
+                <h3 class="caption">Сравнение направлений</h3>
+            <table class="tab">
+                <tr>
+                    <td class="kolonka">Направление</td>
+                    <td class="kolonka">Лучшее время для посещения</td>
+                    <td class="kolonka">Средняя стоимость поездки</td>
+                </tr>
+                <tr>
+                   <td>Озеро Байкал</td>
+                    <td>Июль-август</td>
+                    <td>30 000 руб.</td> 
+                </tr>
+                <tr>
+                   <td>Камчатка</td>
+                    <td>Июль-сентябрь</td>
+                    <td>70 000 руб.</td> 
+                </tr>
+                <tr>
+                   <td>Золотое кольцо</td>
+                    <td>Май-сентябрь</td>
+                    <td>20 000 руб.</td> 
+                </tr>
+                <tr>
+                   <td>Алтай</td>
+                    <td>Июнь-август</td>
+                    <td>25 000 руб.</td> 
+                </tr>
+            </table>
+    
+            </div>
+        </section>
+
+         <section class="block2" id="block2">
+           
+            <h1>Галерея</h1>
+            <h3>Озеро Байкал</h3>
+            <img src="https://i.pinimg.com/originals/7d/73/07/7d7307961a238e1e8e7fd63d9107593b.jpg" class="photo">
+            <p>Озеро Байкал - самое глубокое озеро в мире.</p>
+
+            <h3>Камчатка</h3>
+            <img src="https://kamchatka-ekskursiya.ru/images/tild6464-3731-4263-a465-366633393765__photo_2024-03-13_155.jpeg" class="photo">
+            <p>Камчатка - край вулканов и гейзеров.</p>
+
+             <h3>Алтай</h3>
+            <img src="https://static.tildacdn.com/tild6132-6130-4566-b834-383430356333/photo_2022-08-10_15-.jpg" class="photo">
+            <p>Алтай - горный край с уникальной природой.</p>
+
+
+            <p>Больше фотографий вы найдете на наших ресурсах:</p>
+            <a href="https://yandex.ru/images/search?lr=100508&source=serp&stype=image&text=фото%20байкала">Фото Байкала</a><br>
+            <a href="https://yandex.ru/images/search?lr=100508&text=фото%20Камчатки">Фото Камчатки</a><br>
+            <a href="https://yandex.ru/images/search?lr=100508&text=фото%20Алтая">Фото Алтая</a>
+
+        </section> 
+       
+        <section class="block3" id="block3">
+            <h2 class="caption2">Планирование путешествия</h2>
+            <label for="User_name">Ваше имя:</label><br>
+            <input type="text" id="user_name"name="name" placeholder="Введите Ваше имя"><br>
+            <label for="User_email">Email:</label><br> 
+            <input type="text" id="user_email" name="email" placeholder="example@mail.com"><br>
+            <label for="User_napr">Выберите направление:</label><br> 
+            <select name="napr">
+             <option value="vb">-Выбирите направление-</option>
+             <option value="bk">Озеро Байкал</option>
+             <option value="kam">Камчатка</option>
+             <option value="alt">Алтай</option><br>
+            </select>
+
+            <p>Тип путешествия:</p>
+            <label class="radio-knopka">
+            <span class="radio-text">Индивидуальное</span>
+            <input type="radio" name="tip" value="ind">
+            </label>
+            <label class="radio-knopka">
+            <span class="radio-text">Групповое</span>
+            <input type="radio" name="tip" value="gr">
+            </label>
+
+            <p>Дополнительные услуги:</p>
+            <label class="radio-knopka">
+            <span class="radio-text">Гид</span>
+            <input type="radio" name="usl" value="gid">
+            </label>
+             <label class="radio-knopka">
+            <span class="radio-text">Трансфер</span>
+            <input type="radio" name="usl" value="trans">
+            </label>
+            <label class="radio-knopka">
+            <span class="radio-text">Страховка</span>
+            <input type="radio" name="usl" value="str">
+            </label>
+                                        
+            <p>Комментарии и пожелания:</p>
+            <textarea name="message" rows="3" cols="40" placeholder="Введите Ваши комментарии и пожелания"></textarea><br>
+            <button type="submit" class="btn">Отправить заявку</button>
+            <button type="reset" class="btn">Очистить форму</button>      
+        </section>
+    
+        <section class="block4" id="block4">
+            <h2 class="caption2">Контакты:</h2>
+            <p>Свяжитесь с нами для получения дополнительной информации:
+           <ul class="text2">
+                <li>
+                    Телефон:
+                    <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                </li>
+                <li>        
+                    Email:
+                    <a href="email">info@travel-russia.ru</a>
+                </li>
+                <li>Адрес: Москва, ул. Путешественников, д.10</li> 
+                
+         </ul>
+        </section>
+          
+    </main>
+
+    <footer class="footer" id="footer">
+                <p>© 2023 Мир Путешествия по России. Все права защищены.</p>
+
+    </footer>
+        
+</body>
+</html>

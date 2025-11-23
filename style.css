@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: rgba(140, 167, 239, 0.841);
+    color:rgb(91, 10, 162);
+}
+
+.header {
+    padding: 10px;
+    background-color: rgb(25, 24, 127);
+    text-align: left;
+}
+.navig {
+    display: flex;
+    gap: 20px;
+    padding: 15px;
+    background-color: #105497;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: hsl(0, 33%, 98%);
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #007bff;
+}
+
+.block {
+    margin: 10px;
+    background-color: #fafafa;
+    border-radius: 20px;
+    padding: 60px 20px;
+   
+}
+p {
+    color: black
+}
+  
+.block1 {
+    margin: 10px;
+    background-color: #fafafa;
+    border-radius: 20px;
+    padding: 60px 20px;
+  
+}
+.tab {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    color: black
+}
+
+.tab td {
+    border: 1px solid #090101;
+    padding: 8px;
+    text-align: left;
+    
+}
+
+.tab tr {
+    background-color: hsl(0, 23%, 97%);
+    font-weight: bold;
+}
+  .kolonka{
+    background-color: rgb(140, 143, 143)
+  }
+
+.btn{
+    width: 30%;
+    height: 65px;
+    color:#fcf8f8;
+    background-color: rgb(126, 35, 236);
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: 900;
+    margin: 10px;
+    
+}
+
+.caption{
+    margin: 10px;
+}
+
+.text1{
+    margin: 10px;
+    color: black;
+}
+
+.block2 {
+    margin: 10px;
+    background-color: rgb(240, 238, 238);
+    border-radius: 20px;
+    padding: 60px 20px;
+}
+
+.photo {
+    width: 300px;
+    display: block;
+    margin: 10px;
+    border-radius: 20px;
+}
+
+.block3 {
+    margin: 10px;
+    background-color: #faf6f6;
+    color: black;
+    border-radius: 20px;
+    padding: 60px 20px;
+}
+
+.radio-knopka {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  max-width: 300px;
+}
+
+.radio-text {
+  font-size: 16px;
+  color: #333;
+}
+
+.radio-knopka input[type="radio"] {
+  margin: 0;
+}
+   
+.caption2 {
+    margin-bottom: 20px;
+    color: #105497
+}
+
+.block4 {
+    margin: 10px;
+    background-color: #fafafa;
+    border-radius: 20px;
+    padding: 60px 20px;
+    }
+
+.text2{
+    margin: 10px;
+    color: black;
+}
+
+
+.footer {
+    text-align:center;
+    background-color: rgb(89, 14, 202);
+    padding: 30px;
+    font-size: 14px;
+}
